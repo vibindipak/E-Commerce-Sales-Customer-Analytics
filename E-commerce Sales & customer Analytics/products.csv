@@ -1,0 +1,121 @@
+﻿product_id,product_name,category,unit_price,brand,cost_price
+P0001,Smartphone Model 1,Electronics,14725,Brand C,10996.09
+P0002,Smartphone Model 2,Electronics,48072,Brand A,29356.24
+P0003,Smartphone Model 3,Electronics,60294,Brand A,44833.15
+P0004,Smartphone Model 4,Electronics,69879,Brand D,53751.22
+P0005,Laptop Model 1,Electronics,108362,Brand A,63594.54
+P0006,Laptop Model 2,Electronics,113334,Brand C,76914.61
+P0007,Laptop Model 3,Electronics,112701,Brand D,66862.01
+P0008,Laptop Model 4,Electronics,94076,Brand A,64807.78
+P0009,Headphones Model 1,Electronics,8520,Brand C,4637.84
+P0010,Headphones Model 2,Electronics,10297,Brand D,7320.02
+P0011,Headphones Model 3,Electronics,1540,Brand E,968.9
+P0012,Headphones Model 4,Electronics,1410,Brand B,948.51
+P0013,Smartwatch Model 1,Electronics,5312,Brand E,2797.96
+P0014,Smartwatch Model 2,Electronics,4281,Brand E,3000.19
+P0015,Smartwatch Model 3,Electronics,5399,Brand D,3503.72
+P0016,Smartwatch Model 4,Electronics,3263,Brand B,2227.21
+P0017,Tablet Model 1,Electronics,31432,Brand D,18924.38
+P0018,Tablet Model 2,Electronics,40410,Brand E,22545.27
+P0019,Tablet Model 3,Electronics,27672,Brand B,17522.23
+P0020,Tablet Model 4,Electronics,18405,Brand E,14087.82
+P0021,Bluetooth Speaker Model 1,Electronics,5827,Brand E,3375.15
+P0022,Bluetooth Speaker Model 2,Electronics,4413,Brand C,3070.2
+P0023,Bluetooth Speaker Model 3,Electronics,7589,Brand D,4044.63
+P0024,Bluetooth Speaker Model 4,Electronics,2526,Brand C,1785.14
+P0025,T-Shirt Model 1,Fashion,620,Brand D,360.84
+P0026,T-Shirt Model 2,Fashion,344,Brand E,219.26
+P0027,T-Shirt Model 3,Fashion,1694,Brand A,1042.85
+P0028,T-Shirt Model 4,Fashion,1246,Brand A,684.48
+P0029,Jeans Model 1,Fashion,1836,Brand B,1119.69
+P0030,Jeans Model 2,Fashion,2251,Brand E,1375.43
+P0031,Jeans Model 3,Fashion,2100,Brand B,1377.07
+P0032,Jeans Model 4,Fashion,1141,Brand E,881.78
+P0033,Sneakers Model 1,Fashion,2868,Brand C,1841.84
+P0034,Sneakers Model 2,Fashion,1689,Brand B,1279.84
+P0035,Sneakers Model 3,Fashion,4133,Brand E,2645.14
+P0036,Sneakers Model 4,Fashion,2943,Brand C,1612.65
+P0037,Handbag Model 1,Fashion,6229,Brand B,3611.82
+P0038,Handbag Model 2,Fashion,2628,Brand A,1645.01
+P0039,Handbag Model 3,Fashion,6430,Brand A,3887.55
+P0040,Handbag Model 4,Fashion,2135,Brand A,1590.82
+P0041,Wrist Watch Model 1,Fashion,5865,Brand B,4084.67
+P0042,Wrist Watch Model 2,Fashion,5847,Brand D,3919.6
+P0043,Wrist Watch Model 3,Fashion,810,Brand B,524.65
+P0044,Wrist Watch Model 4,Fashion,729,Brand A,454.38
+P0045,Kurta Model 1,Fashion,1682,Brand B,1142.36
+P0046,Kurta Model 2,Fashion,722,Brand C,398.83
+P0047,Kurta Model 3,Fashion,1630,Brand E,916.48
+P0048,Kurta Model 4,Fashion,2154,,1289.84
+P0049,Mixer Grinder Model 1,Home & Kitchen,5208,Brand A,2939.96
+P0050,Mixer Grinder Model 2,Home & Kitchen,4584,,3190.67
+P0051,Mixer Grinder Model 3,Home & Kitchen,1951,Brand E,1027.08
+P0052,Mixer Grinder Model 4,Home & Kitchen,5509,Brand D,3094.11
+P0053,Cookware Set Model 1,Home & Kitchen,2516,Brand E,1898.77
+P0054,Cookware Set Model 2,Home & Kitchen,3018,Brand E,2352.11
+P0055,Cookware Set Model 3,Home & Kitchen,3872,Brand D,2504.31
+P0056,Cookware Set Model 4,Home & Kitchen,2121,Brand E,1376.1
+P0057,Bedsheet Model 1,Home & Kitchen,885,Brand A,638.16
+P0058,Bedsheet Model 2,Home & Kitchen,1380,Brand E,730.58
+P0059,Bedsheet Model 3,Home & Kitchen,2343,Brand E,1478.49
+P0060,Bedsheet Model 4,Home & Kitchen,1606,Brand E,876.8
+P0061,Vacuum Cleaner Model 1,Home & Kitchen,10634,Brand C,6638.18
+P0062,Vacuum Cleaner Model 2,Home & Kitchen,6121,Brand D,4748.63
+P0063,Vacuum Cleaner Model 3,Home & Kitchen,8083,,5786.98
+P0064,Vacuum Cleaner Model 4,Home & Kitchen,8858,Brand D,6874.8
+P0065,Water Bottle Model 1,Home & Kitchen,470,Brand B,335.57
+P0066,Water Bottle Model 2,Home & Kitchen,530,Brand C,359.4
+P0067,Water Bottle Model 3,Home & Kitchen,914,Brand D,654.51
+P0068,Water Bottle Model 4,Home & Kitchen,341,Brand B,235.76
+P0069,Air Fryer Model 1,Home & Kitchen,10309,Brand B,6604.53
+P0070,Air Fryer Model 2,Home & Kitchen,4229,Brand B,2520.75
+P0071,Air Fryer Model 3,Home & Kitchen,10627,Brand D,6963.3
+P0072,Air Fryer Model 4,Home & Kitchen,4862,Brand D,2855.01
+P0073,Face Wash Model 1,Beauty,232,Brand D,150.0
+P0074,Face Wash Model 2,Beauty,449,Brand A,250.54
+P0075,Face Wash Model 3,Beauty,323,Brand E,215.44
+P0076,Face Wash Model 4,Beauty,371,Brand D,216.58
+P0077,Moisturizer Model 1,Beauty,1168,Brand A,696.52
+P0078,Moisturizer Model 2,Beauty,1410,Brand B,916.14
+P0079,Moisturizer Model 3,Beauty,1228,Brand C,690.45
+P0080,Moisturizer Model 4,Beauty,942,Brand B,725.55
+P0081,Sunscreen Model 1,Beauty,1146,Brand A,729.09
+P0082,Sunscreen Model 2,Beauty,1191,Brand B,728.41
+P0083,Sunscreen Model 3,Beauty,1178,Brand A,621.5
+P0084,Sunscreen Model 4,Beauty,264,Brand A,195.16
+P0085,Perfume Model 1,Beauty,3513,Brand B,2398.38
+P0086,Perfume Model 2,Beauty,3789,Brand E,2380.5
+P0087,Perfume Model 3,Beauty,649,Brand C,378.91
+P0088,Perfume Model 4,Beauty,4566,Brand C,3258.92
+P0089,Hair Dryer Model 1,Beauty,4216,Brand D,3228.71
+P0090,Hair Dryer Model 2,Beauty,831,Brand C,514.4
+P0091,Hair Dryer Model 3,Beauty,2159,Brand A,1198.39
+P0092,Hair Dryer Model 4,Beauty,4312,Brand B,2364.66
+P0093,Shampoo Model 1,Beauty,212,Brand B,110.59
+P0094,Shampoo Model 2,Beauty,768,Brand C,547.91
+P0095,Shampoo Model 3,Beauty,765,Brand C,593.0
+P0096,Shampoo Model 4,Beauty,237,Brand B,184.42
+P0097,Yoga Mat Model 1,Sports,679,Brand C,491.52
+P0098,Yoga Mat Model 2,Sports,777,Brand E,436.8
+P0099,Yoga Mat Model 3,Sports,928,Brand B,718.46
+P0100,Yoga Mat Model 4,Sports,1779,Brand C,1076.71
+P0101,Dumbbells Model 1,Sports,1350,Brand C,819.1
+P0102,Dumbbells Model 2,Sports,1720,Brand D,1201.78
+P0103,Dumbbells Model 3,Sports,3124,Brand D,1664.32
+P0104,Dumbbells Model 4,Sports,4737,Brand D,3480.27
+P0105,Cricket Bat Model 1,Sports,2807,Brand B,2187.49
+P0106,Cricket Bat Model 2,Sports,3865,,2788.67
+P0107,Cricket Bat Model 3,Sports,2653,,1918.74
+P0108,Cricket Bat Model 4,Sports,5993,Brand B,3724.54
+P0109,Football Model 1,Sports,1610,Brand E,864.79
+P0110,Football Model 2,Sports,372,Brand B,270.11
+P0111,Football Model 3,Sports,1715,Brand C,1158.07
+P0112,Football Model 4,Sports,1815,Brand C,1372.92
+P0113,Running Shoes Model 1,Sports,1792,Brand C,985.87
+P0114,Running Shoes Model 2,Sports,3867,Brand E,2317.62
+P0115,Running Shoes Model 3,Sports,2298,Brand A,1410.44
+P0116,Running Shoes Model 4,Sports,2263,Brand C,1578.79
+P0117,Cycling Helmet Model 1,Sports,3986,Brand D,2889.11
+P0118,Cycling Helmet Model 2,Sports,3412,Brand E,2626.78
+P0119,Cycling Helmet Model 3,Sports,2722,Brand D,1624.51
+P0120,Cycling Helmet Model 4,Sports,1578,Brand E,1023.09
